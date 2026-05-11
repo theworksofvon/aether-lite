@@ -1,0 +1,33 @@
+# ESP-IDF build outputs
+build/
+sdkconfig
+sdkconfig.old
+sdkconfig.ci
+
+# Managed components (resolved from idf_component.yml manifests)
+managed_components/
+dependencies.lock
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Compiled / binary artifacts
+*.o
+*.obj
+*.a
+*.elf
+*.bin
+*.map
+
+# Python venvs / caches (in case tooling drops them here)
+.venv/
+__pycache__/
+*.pyc
