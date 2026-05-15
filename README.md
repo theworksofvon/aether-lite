@@ -1,0 +1,1 @@
+Optimized Aether implementation for STM32
