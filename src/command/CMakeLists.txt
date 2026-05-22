@@ -1,5 +1,5 @@
 idf_component_register(
-    SRCS "command_router.cpp"
+    SRCS "command.c"
     INCLUDE_DIRS "include"
-    REQUIRES protocol config state fc events
+    REQUIRES protocol radio fc
 )

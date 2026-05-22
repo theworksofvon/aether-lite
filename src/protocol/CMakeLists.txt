@@ -1,5 +1,4 @@
 idf_component_register(
-    SRCS "config.cpp"
+    SRCS "protocol.c"
     INCLUDE_DIRS "include"
-    REQUIRES protocol
 )
