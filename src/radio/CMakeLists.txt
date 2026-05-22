@@ -1,7 +1,5 @@
 idf_component_register(
-    SRCS
-        "radio_link.cpp"
-        "nrf_driver.cpp"
+    SRCS "radio.c"
     INCLUDE_DIRS "include"
-    REQUIRES protocol config driver esp_timer
+    REQUIRES protocol
 )

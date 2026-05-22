@@ -1,5 +1,5 @@
 idf_component_register(
-    SRCS "app.cpp"
+    SRCS "app.c"
     INCLUDE_DIRS "include"
-    REQUIRES config state fc protocol freertos
+    REQUIRES protocol radio fc command freertos
 )
