@@ -118,3 +118,23 @@ aether_drone_id_t aether_drone_id_from_string(const char *s);
 aether_group_id_t aether_group_id_from_string(const char *s);
 bool              aether_drone_id_eq(aether_drone_id_t a, aether_drone_id_t b);
 bool              aether_group_id_eq(aether_group_id_t a, aether_group_id_t b);
+
+bool aether_protocol_peek_packet_type(const uint8_t *buf, size_t len,
+                                      aether_packet_type_t *out);
+
+bool aether_protocol_serialize_command(const aether_command_packet_t *pkt,
+                                       uint8_t *buf, size_t buf_len,
+                                       size_t *out_len);
+bool aether_protocol_serialize_telemetry(const aether_telemetry_packet_t *pkt,
+                                         uint8_t *buf, size_t buf_len,
+                                         size_t *out_len);
+bool aether_protocol_serialize_event(const aether_event_packet_t *pkt,
+                                     uint8_t *buf, size_t buf_len,
+                                     size_t *out_len);
+
+bool aether_protocol_deserialize_command(const uint8_t *buf, size_t len,
+                                         aether_command_packet_t *out);
+bool aether_protocol_deserialize_telemetry(const uint8_t *buf, size_t len,
+                                           aether_telemetry_packet_t *out);
+bool aether_protocol_deserialize_event(const uint8_t *buf, size_t len,
+                                       aether_event_packet_t *out);
